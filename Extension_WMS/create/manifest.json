@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "WMS_AUTO",
+  "version": "1.0",
+  "content_scripts": [
+    {
+      "matches": ["https://wms.thegioididong.com/JobCard/AddNewJobCard"],
+      "js": ["content.js"]
+    }
+  ]
+}

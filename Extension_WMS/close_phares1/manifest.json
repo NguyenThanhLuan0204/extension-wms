@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "WMS_AUTO_close1",
+  "version": "1.0",
+  "content_scripts": [
+    {
+      "matches": ["https://wms.thegioididong.com/Info/SearchJobCardAd"],
+      "js": ["content.js"]
+    }
+  ]
+}
